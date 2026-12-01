@@ -7,12 +7,12 @@ trabajo (canvas, prompts, instrucciones para agentes, flujos, listas de verifica
 fichas de indicadores, plan de tres fases) y dos **herramientas de verificaciêÂ³n** para cursos ARCKHê
 en formato v5 (verificador por lecciêÂ³n y prueba headless del motor).
 
-NaciêÂ³ del curso [Copilot + Agentes para Empresas](https://linnoff88-dev.github.io/
+NaciêÂ³ del curso [Copilot + Agentes para Empresas](https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
 (ARCKHê AI PRO, 9 lecciones, formato v5). El curso enseêÂ±a; este repo entrega lo que se lleva al
 lunes.
 
-- GuêÂ­a de uso (pêÂ¡gina): https://linnoff88-dev.github.io/
-- Curso de origen: https://linnoff88-dev.github.io/
+- GuêÂ­a de uso (pêÂ¡gina): https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
+- Curso de origen: https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
 
 ---
 
@@ -110,7 +110,7 @@ markup de la lecciêÂ³n no cumple el contrato (ver `formato-curso-v5/SKILL.m
 ## 4. Estructura
 
 ```
-copilot-agentes-kit/
+arckhe-copilot-agentes-kit/
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md
 ê¢âÅê¢ââ¬ê¢ââ¬ kit/                 modelos em markdown (01ê¢â¬â10)
 ê¢âÅê¢ââ¬ê¢ââ¬ tools/

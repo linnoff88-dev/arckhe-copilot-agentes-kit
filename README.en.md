@@ -4,10 +4,10 @@
 
 Practical **Copilot + Agents for Business** kit: templates people can copy and use at work (canvas, prompts, agent instructions, workflows, onboarding and governance checklists, indicator sheets, three-phase plan) and two **verification tools** for ARCKHê v5 courses (per-lesson checker and headless engine test).
 
-It grew out of the [Copilot + Agents for Business](https://linnoff88-dev.github.io/ course (ARCKHê AI PRO, 9 lessons, v5 format). The course teaches; this repo provides what you take into Monday.
+It grew out of the [Copilot + Agents for Business](https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/ course (ARCKHê AI PRO, 9 lessons, v5 format). The course teaches; this repo provides what you take into Monday.
 
-- User guide (page): https://linnoff88-dev.github.io/
-- Source course: https://linnoff88-dev.github.io/
+- User guide (page): https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
+- Source course: https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
 
 ---
 
@@ -105,7 +105,7 @@ lesson markup does not meet the contract (see `formato-curso-v5/SKILL.md`).
 ## 4. Structure
 
 ```
-copilot-agentes-kit/
+arckhe-copilot-agentes-kit/
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md
 ê¢âÅê¢ââ¬ê¢ââ¬ kit/                 templates in markdown (01ê¢â¬â10)
 ê¢âÅê¢ââ¬ê¢ââ¬ tools/
