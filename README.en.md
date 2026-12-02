@@ -2,9 +2,9 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-Practical **Copilot + Agents for Business** kit: templates people can copy and use at work (canvas, prompts, agent instructions, workflows, onboarding and governance checklists, indicator sheets, three-phase plan) and two **verification tools** for ARCKHê v5 courses (per-lesson checker and headless engine test).
+Practical **Copilot + Agents for Business** kit: templates people can copy and use at work (canvas, prompts, agent instructions, workflows, onboarding and governance checklists, indicator sheets, three-phase plan) and two **verification tools** for ARCKHÉ v5 courses (per-lesson checker and headless engine test).
 
-It grew out of the [Copilot + Agents for Business](https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/ course (ARCKHê AI PRO, 9 lessons, v5 format). The course teaches; this repo provides what you take into Monday.
+It grew out of the [Copilot + Agents for Business](https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/ course (ARCKHÉ AI PRO, 9 lessons, v5 format). The course teaches; this repo provides what you take into Monday.
 
 - User guide (page): https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
 - Source course: https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
@@ -40,7 +40,7 @@ availability vary by license and company; the logic does not.
 
 ---
 
-## 2. The tools (`tools/`) ê¢â¬â verification for ARCKHê v5 courses
+## 2. The tools (`tools/`) ê¢â¬â verification for ARCKHÉ v5 courses
 
 Two tools created during course production that work for any course in v5 format
 (and the engine test also works for v4).
@@ -98,7 +98,7 @@ lesson markup does not meet the contract (see `formato-curso-v5/SKILL.md`).
 2. When you finish each lesson: `python3 tools/check-v5.py parts/NN-aula.html` ê¢â â fix until there are no warnings, adjust `data-tempo` to the estimate (or higher), and sync the track card.
 3. Concatenate into `curso.html`, write `landing.html`, `index.html` (redirect), and `.nojekyll`.
 4. `node tools/browser-test.cjs .` ê¢â â `ERROS: nenhum`.
-5. Cover via `capa-ARCKHê`, `git push`, GitHub Pages, catalog via `atualiza-portal`.
+5. Cover via `capa-ARCKHÉ`, `git push`, GitHub Pages, catalog via `atualiza-portal`.
 
 ---
 
@@ -118,7 +118,7 @@ arckhe-copilot-agentes-kit/
 ## 5. Origin and license
 
 Content derived from the ê¢â¬ÅCopilot + Agents for Business ê¢â¬â From AI-assisted work to corporate process
-automationê¢â¬Â training (ARCKHê, Sep/2026). Research and educational material; the cases (occupational
+automationê¢â¬Â training (ARCKHÉ, Sep/2026). Research and educational material; the cases (occupational
 safety technician, purchasing analyst, HR manager, finance coordinator) are fictional.
 Official references: [Microsoft 365 Copilot](https://learn.microsoft.com/microsoft-365-copilot/) êÂ·
 [Copilot Studio](https://learn.microsoft.com/microsoft-copilot-studio/) êÂ·

@@ -4,11 +4,11 @@
 
 Kit prêÂ¡ctico de **Copilot + Agentes para Empresas**: los modelos que las personas copian y usan en el
 trabajo (canvas, prompts, instrucciones para agentes, flujos, listas de verificaciêÂ³n de incorporaciêÂ³n y gobernanza,
-fichas de indicadores, plan de tres fases) y dos **herramientas de verificaciêÂ³n** para cursos ARCKHê
+fichas de indicadores, plan de tres fases) y dos **herramientas de verificaciêÂ³n** para cursos ARCKHÉ
 en formato v5 (verificador por lecciêÂ³n y prueba headless del motor).
 
 NaciêÂ³ del curso [Copilot + Agentes para Empresas](https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
-(ARCKHê AI PRO, 9 lecciones, formato v5). El curso enseêÂ±a; este repo entrega lo que se lleva al
+(ARCKHÉ AI PRO, 9 lecciones, formato v5). El curso enseêÂ±a; este repo entrega lo que se lleva al
 lunes.
 
 - GuêÂ­a de uso (pêÂ¡gina): https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
@@ -45,7 +45,7 @@ la disponibilidad varêÂ­an segêÂºn la licencia y la empresa; la lê�
 
 ---
 
-## 2. Las herramientas (`tools/`) ê¢â¬â verificaciêÂ³n de cursos ARCKHê v5
+## 2. Las herramientas (`tools/`) ê¢â¬â verificaciêÂ³n de cursos ARCKHÉ v5
 
 Dos herramientas que surgieron durante la producciêÂ³n del curso y sirven para cualquier curso en formato v5
 (y la prueba del motor tambiêÂ©n sirve para v4).
@@ -103,7 +103,7 @@ markup de la lecciêÂ³n no cumple el contrato (ver `formato-curso-v5/SKILL.m
 2. Al terminar cada lecciêÂ³n: `python3 tools/check-v5.py parts/NN-aula.html` ê¢â â corrige hasta que no haya avisos, ajusta el `data-tempo` al tiempo estimado (o mêÂ¡s) y sincroniza la tarjeta de la ruta.
 3. Concatena en `curso.html`, escribe `landing.html`, `index.html` (redirecciêÂ³n) y `.nojekyll`.
 4. `node tools/browser-test.cjs .` ê¢â â `ERROS: nenhum`.
-5. Portada con `capa-ARCKHê`, `git push`, GitHub Pages, catêÂ¡logo con `atualiza-portal`.
+5. Portada con `capa-ARCKHÉ`, `git push`, GitHub Pages, catêÂ¡logo con `atualiza-portal`.
 
 ---
 
@@ -123,7 +123,7 @@ arckhe-copilot-agentes-kit/
 ## 5. Origen y licencia
 
 Contenido derivado de la formaciêÂ³n êÂ«Copilot + Agentes para Empresas ê¢â¬â Del trabajo con IA a la automatizaciêÂ³n
-de los procesos corporativosêÂ» (ARCKHê, sept/2026). Material de investigaciêÂ³n y enseêÂ±anza; los casos (têÂ©cnica de
+de los procesos corporativosêÂ» (ARCKHÉ, sept/2026). Material de investigaciêÂ³n y enseêÂ±anza; los casos (têÂ©cnica de
 seguridad laboral, analista de compras, gerente de RR. HH., coordinador financiero) son ficticios.
 Referencias oficiales: [Microsoft 365 Copilot](https://learn.microsoft.com/microsoft-365-copilot/) êÂ·
 [Copilot Studio](https://learn.microsoft.com/microsoft-copilot-studio/) êÂ·
