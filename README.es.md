@@ -8,7 +8,7 @@ fichas de indicadores, plan de tres fases) y dos **herramientas de verificaciê�
 en formato v5 (verificador por lecciêÂ³n y prueba headless del motor).
 
 NaciêÂ³ del curso [Copilot + Agentes para Empresas](https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
-(ARCKHÉ AI PRO, 9 lecciones, formato v5). El curso enseêÂ±a; este repo entrega lo que se lleva al
+(ARCKHÉ AI, 9 lecciones, formato v5). El curso enseêÂ±a; este repo entrega lo que se lleva al
 lunes.
 
 - GuêÂ­a de uso (pêÂ¡gina): https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/

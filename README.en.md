@@ -4,7 +4,7 @@
 
 Practical **Copilot + Agents for Business** kit: templates people can copy and use at work (canvas, prompts, agent instructions, workflows, onboarding and governance checklists, indicator sheets, three-phase plan) and two **verification tools** for ARCKHÉ v5 courses (per-lesson checker and headless engine test).
 
-It grew out of the [Copilot + Agents for Business](https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/ course (ARCKHÉ AI PRO, 9 lessons, v5 format). The course teaches; this repo provides what you take into Monday.
+It grew out of the [Copilot + Agents for Business](https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/ course (ARCKHÉ AI, 9 lessons, v5 format). The course teaches; this repo provides what you take into Monday.
 
 - User guide (page): https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
 - Source course: https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
