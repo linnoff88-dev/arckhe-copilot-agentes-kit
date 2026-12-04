@@ -7,12 +7,12 @@ trabalho (canvas, prompts, instruções de agente, fluxos, checklists de integra
 fichas de indicador, plano de três fases) e duas **ferramentas de verificação** para cursos ARCKHÉ AI
 no formato v5 (verificador por aula e teste headless do motor).
 
-Nasceu do curso [Copilot + Agentes para Empresas](https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/copilot-agentic/)
+Nasceu do curso [Copilot + Agentes para Empresas](https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/)
 (ARCKHÉ AI, 9 aulas, formato v5). O curso ensina; este repo entrega o que se leva para a
 segunda-feira.
 
 - Guia de uso (página): https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/guia/
-- Curso de origem: https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/copilot-agentic/
+- Curso de origem: https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/
 
 ---
 
