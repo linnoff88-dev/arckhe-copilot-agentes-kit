@@ -4,10 +4,10 @@
 
 Practical **Copilot + Agents for Business** kit: templates people can copy and use at work (canvas, prompts, agent instructions, workflows, onboarding and governance checklists, indicator sheets, three-phase plan) and two **verification tools** for ARCKHÉ AI v5 courses (per-lesson checker and headless engine test).
 
-It grew out of the [Copilot + Agents for Business](https://inematds.github.io/copilot-agentic/) course (ARCKHÉ AI.CLUB PRO, 9 lessons, v5 format). The course teaches; this repo provides what you take into Monday.
+It grew out of the [Copilot + Agents for Business](https://linnoff88-dev.github.io/arckhe-copilot-agentic/) course (ARCKHÉ AI.CLUB PRO, 9 lessons, v5 format). The course teaches; this repo provides what you take into Monday.
 
-- User guide (page): https://inematds.github.io/copilot-agentes-kit/guia/en/
-- Source course: https://inematds.github.io/copilot-agentic/
+- User guide (page): https://linnoff88-dev.github.io/arckhe-copilot-agentes-kit/guia/en/
+- Source course: https://linnoff88-dev.github.io/arckhe-copilot-agentic/
 
 ---
 
@@ -98,7 +98,7 @@ lesson markup does not meet the contract (see `formato-curso-v5/SKILL.md`).
 2. When you finish each lesson: `python3 tools/check-v5.py parts/NN-aula.html` → fix until there are no warnings, adjust `data-tempo` to the estimate (or higher), and sync the track card.
 3. Concatenate into `curso.html`, write `landing.html`, `index.html` (redirect), and `.nojekyll`.
 4. `node tools/browser-test.cjs .` → `ERROS: nenhum`.
-5. Cover via `capa-inema`, `git push`, GitHub Pages, catalog via `atualiza-portal`.
+5. Cover via `capa-arckhé`, `git push`, GitHub Pages, catalog via `atualiza-portal`.
 
 ---
 
