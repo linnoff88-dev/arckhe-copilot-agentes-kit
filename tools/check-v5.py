@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""check-v5.py — verificador do formato-curso v5 (ARCKHê), por aula ou arquivo inteiro.
+"""check-v5.py — verificador do formato-curso v5 (ARCKHÉ), por aula ou arquivo inteiro.
 
 Uso:
   python3 tools/check-v5.py curso.html            # arquivo inteiro (agrega)
