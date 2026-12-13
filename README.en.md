@@ -98,7 +98,7 @@ lesson markup does not meet the contract (see `formato-curso-v5/SKILL.md`).
 2. When you finish each lesson: `python3 tools/check-v5.py parts/NN-aula.html` → fix until there are no warnings, adjust `data-tempo` to the estimate (or higher), and sync the track card.
 3. Concatenate into `curso.html`, write `landing.html`, `index.html` (redirect), and `.nojekyll`.
 4. `node tools/browser-test.cjs .` → `ERROS: nenhum`.
-5. Cover via `capa-arckhé`, `git push`, GitHub Pages, catalog via `atualiza-portal`.
+5. Cover via `capa-ARCKHÉ`, `git push`, GitHub Pages, catalog via `atualiza-portal`.
 
 ---
 
